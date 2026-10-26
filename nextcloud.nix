@@ -57,6 +57,7 @@ in {
 
       phpOptions = {
         "opcache.interned_strings_buffer" = "16"; # in MiB; default is 8, but NextCloud admin panel told me to increase it
+        "session.upload_progress.enabled" = "Off"; # php2shell mitigation
       };
     };
 
