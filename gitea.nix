@@ -52,7 +52,6 @@ in {
 
       settings = {
         server = {
-          DOMAIN = cfg.domainName;
           ROOT_URL = "https://${cfg.domainName}/";
           HTTP_ADDR = "127.0.0.1";
           HTTP_PORT = internalListenPort;
