@@ -235,7 +235,7 @@ in {
     systemd.services.auto-health-check = mkIf (!config.my.workstation.enabled) {
       description = "daily health check that reports to Matrix chat";
       requires = [ "network-online.target" ];
-      after = [ "network.target" "network-online.target" ];
+      after = [ "network.target" "network-online.target" ] ++ optional config.services.matrix-synapse.enable "matrix-synapse.service";
       path = with pkgs; [ bash gawk script2matrix health-check-script ];
       startAt = "6,18:00:00"; # at 06:00 and 18:00
 
