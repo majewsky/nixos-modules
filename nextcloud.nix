@@ -8,7 +8,7 @@ let
 
   cfg = config.my.services.nextcloud;
 
-  postgresVersion = 18;
+  postgresVersion = 19;
   prepareForNextPostgresVersion = false;
 
 in {
