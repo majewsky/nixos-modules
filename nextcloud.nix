@@ -41,12 +41,11 @@ in {
       database.createLocally = true;
 
       # NOTE: services.nextcloud.config is only used for the initial setup, afterwards Nextcloud's stateful config takes precedence
+      # NOTE: After installation, use `nextcloud-occ user:add <username>` and `nextcloud-occ group:adduser admin <username>` for initial admin access.
       config = {
         dbtype = "pgsql";
         dbuser = "nextcloud";
         dbname = "nextcloud";
-        adminpassFile = toString /var/lib/nextcloud-root-password;
-        adminuser = "root";
       };
 
       settings = {
