@@ -36,7 +36,7 @@ in {
     services.nextcloud = {
       enable = true;
       hostName = cfg.domainName;
-      package = pkgs.nextcloud33;
+      package = pkgs.nextcloud35;
 
       database.createLocally = true;
 
