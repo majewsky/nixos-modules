@@ -149,9 +149,7 @@ in {
     };
 
     # limit disk usage of persistent syslog
-    services.journald.extraConfig = ''
-      SystemMaxUse=512M
-    '';
+    services.journald.settings.Journal.SystemMaxUse = "512M";
 
     # nixos-manual-html.drv is frequently causing autoupgrade on my smaller VMs to die to OOM
     documentation.nixos.enable = config.my.workstation.enabled;
